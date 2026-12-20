@@ -1,0 +1,33 @@
+:root{color-scheme:dark;--ice:#75f4e1;--muted:#bed0d8;--line:#2a404b}
+*{box-sizing:border-box}
+body{margin:0;background:#06131d;color:#f7f9fc;font:18px/1.58 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+header{border-bottom:1px solid var(--line)}
+nav,footer,section,article{width:min(1120px,90%);margin:auto}
+nav,footer,.brand{display:flex;align-items:center;gap:clamp(14px,3vw,40px)}
+nav{height:82px;font-size:16px}
+a{color:var(--ice);text-underline-offset:.25em;overflow-wrap:anywhere}
+a:focus-visible{outline:3px solid #ffcc84;outline-offset:5px}
+nav a,.action{color:inherit;text-decoration:none}
+nav a:hover,footer a:hover{text-decoration:underline}
+.brand{font-weight:740;letter-spacing:-.04em;margin-right:auto;font-size:21px;gap:10px}
+.brand img{border-radius:23%}
+.hero,.feature{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:4%;padding:5.5rem 0}
+.hero{min-height:68vh}
+.mic{width:100%;filter:drop-shadow(0 0 65px #32dece42)}
+.eyebrow{font-size:14px;text-transform:uppercase;letter-spacing:.14em;color:var(--ice);font-weight:720}
+h1,h2{letter-spacing:-.056em;line-height:1.055;margin:0 0 .4em}
+h1{font-size:clamp(46px,6.8vw,94px)}h2{font-size:clamp(38px,4.7vw,70px)}
+em{color:var(--ice);font-style:normal}
+p{color:var(--muted);margin:.65em 0 1.35em}
+.intro{font-size:clamp(20px,2vw,26px)}
+.action{display:inline-flex;gap:22px;align-items:center;border-radius:999px;background:var(--ice);color:#031b22;font-size:17px;font-weight:700;padding:14px 23px}
+.feature,footer{border-top:1px solid var(--line)}
+.feature{padding-inline:4%;background:radial-gradient(ellipse at 25% 50%,#123b46,transparent 52%)}
+.flip{background:radial-gradient(ellipse at 75% 50%,#242d54,transparent 52%)}
+.feature img{justify-self:center;width:min(265px,78%);border:5px solid #24323e;border-radius:12%/5.6%;box-shadow:0 22px 46px #0007}
+.flip img{order:1}
+.feature p:not(.eyebrow){font-size:21px}
+article{max-width:790px;margin:5rem auto 7rem}
+article h2{font-size:clamp(26px,3.2vw,38px);margin-top:1.3em}
+footer{font-size:15px;color:var(--muted);padding:2em 0;flex-wrap:wrap}footer span{margin-right:auto}
+@media(max-width:700px){nav{font-size:14px;height:68px}.brand{font-size:17px;gap:5px}.brand img{width:30px;height:30px}.hero,.feature{grid-template-columns:1fr;padding:48px 0;gap:24px;min-height:auto}.hero h1{font-size:clamp(52px,12vw,76px)}.mic{width:min(86%,350px);margin:auto}.feature img{order:2;width:min(68%,245px)}article{margin:3rem auto}footer span{width:100%}}
