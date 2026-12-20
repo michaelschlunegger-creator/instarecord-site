@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>InstaRecord · Voice recorder and transcripts for iPhone and Apple Watch</title>
+<meta name="description" content="Mark the moment a decision is made. Find it in a transcript and turn it into meeting minutes. Explore InstaRecord for iPhone and Apple Watch.">
+<meta property="og:title" content="InstaRecord · From voice notes to meeting minutes"><meta property="og:image" content="https://instarecord-site.pages.dev/social.jpg">
+<link rel="icon" href="icon.webp"><link rel="stylesheet" href="site.css"><script src="interact.js" defer></script>
+</head>
+<body>
+<header><nav aria-label="Main"><a class="brand" href="./"><img src="icon.webp" width="44" height="44" alt="">InstaRecord</a><a class="wide" href="#tour">Features</a><a class="wide" href="#templates">Templates</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav></header>
+<main>
+<div class="stage">
+<canvas id="spectrum" aria-hidden="true"></canvas>
+<section class="hero">
+<div class="lead"><p class="small">iPhone &nbsp; + &nbsp; Apple Watch</p>
+<h1>From voice <br>notes to <em>meeting <br>minutes.</em></h1>
+<p class="intro">Mark a decision as you record. Find it in the transcript, listen again and send a document everyone can use.</p>
+<div class="cta"><button class="action" id="play"><svg aria-hidden="true" width="19" height="21" viewBox="0 0 19 21"><path d="M2 2 Q2 0 4 1 L18 9 Q20 10.5 18 12 L4 20 Q2 21 2 19Z" fill="currentColor"/></svg>Watch the demo <span>0:24</span></button><a href="#templates">Try the styles</a></div>
+<p class="launch">Coming to the App Store &nbsp;·&nbsp; One purchase &nbsp;·&nbsp; No subscription</p>
+</div>
+<div class="show"><div class="phone"><img src="record.webp" alt="InstaRecord on iPhone with the Start recording button below a chrome microphone" fetchpriority="high"></div><div class="watch"><img src="watch.webp" alt="Watch controls to record on Watch or iPhone" fetchpriority="high"></div></div>
+</section></div>
+<section id="tour" class="tour"><div class="copy">
+<p class="small">Explore the app</p><h2 id="step-title">Keep the original.</h2>
+<div class="chooser">
+<button aria-pressed="true" data-step="read">Listen and edit</button><button aria-pressed="false" data-step="wrist">On your wrist</button><button aria-pressed="false" data-step="send">Share a copy</button>
+</div>
+<p id="step" aria-live="polite">Tap a timestamp to revisit a detail. With timed words, select a passage and listen to the edit. Save a new version and keep the first take in your library.</p>
+</div>
+<div class="sample"><img id="feature" src="read.webp" alt="A linked transcript in the audio editor" loading="lazy"></div></section>
+<div class="paper"><section id="templates" class="template"><div class="copy">
+<p class="small">Meeting minutes</p><h2>Same meeting.<br>Five styles.</h2>
+<p>Try a different layout for the same discussion. In the app, tap numbered fields to add decisions, hide details you don’t need or sign the page. Export a Word file or PDF.</p>
+<div class="options" aria-label="Choose a document style">
+<button data-look="classic" aria-pressed="false">Classic</button><button data-look="modern" aria-pressed="false">Modern</button><button data-look="professional" aria-pressed="false">Professional</button><button data-look="artistic" aria-pressed="true">Artistic</button><button data-look="minimal" aria-pressed="false">Minimal</button></div>
+<a class="line" href="examples.pdf">Open all five examples (PDF)</a>
+</div><figure><button class="zoom" aria-label="Enlarge the document"><img id="sheet" src="artistic.webp" alt="Filled example of meeting minutes in the Artistic style" loading="lazy"></button><figcaption id="caption" aria-live="polite">Artistic · Fictional example · Tap to enlarge</figcaption></figure></section></div>
+<section class="last"><p class="small">Private by design</p><h2>Saved on your device first.</h2><p>Transcription runs on supported iPhones. Choose whether to sync with iCloud and what to share. No separate account or ads.</p>
+<details><summary>Do I need an Apple Watch?</summary><p>No. Record, edit and create documents on an iPhone with iOS 27 or later. The optional paired companion requires watchOS 27 or later.</p></details>
+<details><summary>Can I share before the transcript is finished?</summary><p>Yes. Open Share after recording and choose audio only, available text, or both. Preview the selection before sending.</p></details>
+<details><summary>What does it cost?</summary><p>The planned US price is $1.99 for a single purchase. Local prices vary. There is no subscription.</p></details>
+<details><summary>Which features need Apple Intelligence?</summary><p>Optional suggestions such as arranging supported document sections use Apple Intelligence when available. Recording and manual editing work without it. Transcription depends on language, hardware and speech resources. Review generated text before relying on it.</p></details>
+<p class="fine">Ask permission before recording. See the <a href="privacy.html">privacy policy</a> or <a href="support.html">get support</a>.</p>
+</section>
+</main>
+<footer><span>© 2026 Michael Schlunegger</span><a href="support.html">Support</a><a href="privacy.html">Privacy Policy</a></footer>
+<dialog id="demo" aria-label="InstaRecord walkthrough"><button class="close" aria-label="Close video">×</button><video playsinline controls preload="none" poster="record.webp" src="walkthrough.mp4" aria-label="InstaRecord app walkthrough with music and no speech"></video><a href="walkthrough.mp4">Open the video separately</a></dialog>
+<dialog id="larger" aria-label="Full document"><button class="close" aria-label="Close document">×</button><img id="large" alt="Enlarged sample document"></dialog>
+</body></html>
