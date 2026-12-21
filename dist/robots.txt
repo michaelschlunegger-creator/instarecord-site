@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://instarecord-site.pages.dev/sitemap.xml
