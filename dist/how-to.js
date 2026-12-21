@@ -1,5 +1,5 @@
 "use strict";
-const input = document.getElementById("find");
+const input = document.getElementById("guide-search");
 const chapters = document.getElementById("chapters");
 const reset = document.getElementById("reset");
 const title = document.getElementById("matches");
@@ -53,7 +53,7 @@ input.addEventListener("input",()=>{
 input.addEventListener("keydown",event=>{
   if(event.key==="Enter"){
     const first = chapters.querySelector("details");
-    if(first) openTopic(first);
+    if(first){history.replaceState(null,"",location.pathname+"#"+first.id);openTopic(first);}
   }
 });
 reset.onclick=()=>{input.value="";search();input.focus();};
@@ -64,7 +64,7 @@ function openTopic(topic) {
   topic.scrollIntoView({block:"start"});
 }
 function navigate() {
-  if(location.hash==="#find"){reset.click();return;}
+  if(location.hash==="#guide-search"){reset.click();return;}
   const match = topics.find(t=>"#"+t.id===location.hash);
   if(match) openTopic(match);
   else if(!location.hash) topics.forEach(t=>t.open=false);
