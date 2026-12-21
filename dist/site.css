@@ -110,3 +110,6 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #fa
  .hero .show{margin-top:2px}
 }
 @media (max-width:380px){.hero .cta{column-gap:12px}.hero .cta .action{padding:13px 12px}}
+nav [aria-current="page"]{color:var(--ice)}
+@media(max-width:520px){header nav{width:94%;gap:12px;font-size:.88rem}header nav>a[href="privacy.html"]{display:none}}
+@media(max-width:350px){header nav{gap:9px;font-size:.81rem}header .brand img{width:26px;height:26px}}
