@@ -15,3 +15,9 @@ The website uses the approved Build 76 simulator examples and help text in `dist
 The homepage draws a decorative sound wave behind the device artwork using a local script and a canvas. No audio, microphone or third-party service is involved. The wave stays still when Reduce Motion is enabled. Otherwise use the round pause or play button at the lower right of the opening section. Motion also stops when the section leaves the screen, the tab is hidden or a dialog is open.
 
 For a visual check, compare the homepage at phone and desktop widths. Check the wave on both sides of the devices, the contrast under the text and the pause button. Pause and resume with a keyboard, open and close the demo, then turn on Reduce Motion and check that the button disappears and the wave stays still. Publishing uses only the files under `dist`.
+
+## Studio credit and device preview
+
+The navigation credits Navarro Studios using the mint and white Pearl logo. The guide uses the Support header through `build_guide.py`. The 13-inch iPad Pro simulator screenshot uses synthetic data from the Build 77 recording screen before pairing. The public page labels the iPad as a preview. It makes no promise of availability in the initial release. Keep Apple Intelligence claims limited to supported devices.
+
+Verify that the credit and header links fit on narrow screens, the iPad availability answer opens and both sides of the Watch band remain visible. The guide lessons and illustrations still describe Build 76.
