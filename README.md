@@ -30,6 +30,11 @@ Open any screenshot for the full-screen viewer. Use the arrows to move between i
 
 ## Homepage artwork
 
-The opening headline pairs recording with meeting minutes. The supporting text explains transcription, optional Apple Intelligence drafting on supported iPhones and user review before sharing. The sample minutes link opens the existing five styles. The previous three-device composition appears in the iPad availability answer.
+The homepage leads with voice recording and transcription for notes, interviews, lectures and meetings. Explore features opens the editor gallery. The Watch shortcut goes to `#remote`, with instructions for controlling a nearby paired iPhone and for using the Watch microphone independently. Keep the open, unlocked iPhone requirement and timer confirmation explicit. The AI section and document examples follow the recording features. Meeting minutes are one example among 20 templates.
 
 The square artwork is a generated product illustration based on the phone and Watch home screens. It is separate from the simulator galleries. The two WebP sizes serve the same composition. Preserve the intrinsic dimensions, high fetch priority, descriptive text and clear space for the wave. On narrow screens the picture appears between the introduction and the drafting explanation.
+
+
+## Website sharing
+
+Run `node tools/render-previews.cjs` from the repository root with Playwright and Chrome available to render the two website cards from local assets. Check the 1200 × 630 link preview and 1080 × 1350 download, including the QR destination. The public share action only includes website text and a URL. Each public page describes the shared artwork in its link metadata. Run `python3 build_guide.py` when the shared Support header changes.

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>InstaRecord website sharing previews</title>
+<link rel="stylesheet" href="../dist/site.css">
+<style>
+body{background:#000}
+article{position:relative;margin:0;isolation:isolate;overflow:hidden;color:#f5fcff;background:radial-gradient(ellipse 55% 90% at 81% 51%,#184d59,transparent 78%),linear-gradient(115deg,#081c27,#010609)}
+.landscape{width:1200px;height:630px;padding:58px 68px}
+.portrait{width:1080px;height:1350px;padding:78px}
+.lockup{display:flex;align-items:center;gap:.4em;font:800 40px Manrope;letter-spacing:-.05em}
+.lockup img{width:1.5em;border-radius:23%}
+h1{font-size:82px;line-height:1.03;letter-spacing:-.061em;margin-top:46px}
+em{display:block}
+p{font:500 28px/1.4 -apple-system,BlinkMacSystemFont,sans-serif;max-width:580px;color:#daebf1;margin:34px 0 0;letter-spacing:-.02em}
+.remote{display:flex;align-items:center;gap:14px;font-weight:650;color:var(--ice);font-size:25px}
+.remote::before{content:"";width:.58em;height:.58em;border-radius:50%;background:currentColor;box-shadow:0 0 21px currentColor}
+.device-art{position:absolute;right:68px;bottom:30px;width:450px;height:570px;z-index:-1}
+.device-art img{display:block;width:100%}
+.device-art .phone{width:250px;top:18px;right:25px;padding:9px;border-radius:15%/7%;transform:rotate(6deg)}
+.device-art .strap{position:absolute;left:23px;bottom:55px;width:183px;transform:rotate(-6deg)}
+.device-art .watch{padding:10px;box-shadow:0 0 0 3px #b6c3c6,0 0 0 6px #1c272b,0 24px 40px #000b}
+.device-art .strap:after{content:"";position:absolute;z-index:-1;inset:-46px 14% -42px;border-radius:18%;background:repeating-linear-gradient(#0002 0 1px,transparent 1px 3px),linear-gradient(90deg,#105962,#459a9f 8%,#11525a 22%,#206b70 82%,#3c8e92 94%,#0e4046)}
+.device-art .watch img{position:relative;z-index:1}
+.portrait .lockup{font-size:53px}
+.portrait h1{font-size:115px;margin:56px 0 60px}
+.portrait p{font-size:38px;max-width:415px}
+.portrait .remote{display:block;max-width:445px;font-size:36px}
+.portrait .device-art{bottom:143px;right:55px;transform-origin:bottom right;transform:scale(1.15)}
+.qr{display:block;width:224px;height:224px;margin-top:46px;border-radius:14px}
+.address{position:absolute;bottom:49px;color:var(--ice);font-weight:600;font-size:30px;letter-spacing:-.01em}
+.ai{position:absolute;bottom:49px;right:70px;max-width:465px;text-align:right;font:500 24px/1.35 system-ui;color:#c0d1d9}
+</style>
+<template>
+  <div class="lockup"><img src="../dist/icon.webp" alt="">InstaRecord</div>
+  <h1>Record audio. <em>Turn it into text.</em></h1>
+  <p>Capture voice notes, interviews, lectures and meetings. Edit and share audio or text.</p>
+  <p class="remote">Start iPhone recordings from your wrist.</p>
+  <div class="device-art">
+    <div class="phone"><img src="../dist/record.webp" alt="iPhone recorder"></div>
+    <div class="strap"><div class="watch"><img src="../dist/screens/watch-home.jpg" alt="Record on Watch or Record on iPhone"></div></div>
+  </div>
+</template>
+<article class="landscape"></article>
+<article class="portrait">
+  <img src="../dist/site-qr.png" alt="InstaRecord website QR code" class="qr">
+  <div class="address">instarecord-site.pages.dev</div>
+  <div class="ai">Smart Fill with Apple Intelligence<br>on supported iPhones</div>
+</article>
+<script>
+  for (const card of document.querySelectorAll('article')) {
+    card.prepend(document.querySelector('template').content.cloneNode(true))
+  }
+</script>
+</html>
