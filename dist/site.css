@@ -12,18 +12,18 @@ nav a,.cta a{color:inherit;text-decoration:none}
 nav a:hover,.cta a:hover{color:var(--ice)}
 button{font:inherit;background:none;color:inherit;border:0;padding:0;cursor:pointer}
 button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #fe9867;outline-offset:6px}
-.stage{position:relative;background:radial-gradient(ellipse 48% 82% at 81% 44%,#164c58 0%,#0c2736 42%,transparent 86%),linear-gradient(#040c11,#061319);overflow:hidden}
+.stage{position:relative;background:linear-gradient(105deg,#06151e,#010608 58%,#000 84%);overflow:hidden}
 canvas{position:absolute;width:100%;height:100%;inset:0;pointer-events:none}
 .hero,.tour,.template{position:relative;display:grid;grid-template-columns:1.12fr 1fr;align-items:center;gap:3%}
-.hero{min-height:clamp(675px,52vw,858px);padding:50px 0 59px}
+.hero{min-height:clamp(590px,49vw,740px);padding:40px 0}
 .small{font-size:.91rem;text-transform:uppercase;font-weight:650;letter-spacing:.15em;color:var(--ice);margin:0 0 23px}
 h1,h2{font-family:Manrope,sans-serif;font-weight:800;letter-spacing:-.06em;line-height:1.045;margin:0}
 h1{font-size:clamp(3rem,6.25vw,5.95rem)}
 em{color:var(--ice);font-style:normal}
 .hero h1 em{display:block}
-.hero h1 em br{display:none}
 .intro,.copy p:not(.small),.last p{color:#c0d1d9;font-size:clamp(1.12rem,1.43vw,1.35rem);max-width:47ch}
-.intro{margin:28px 0 33px}
+.intro{margin:22px 0 0;max-width:45ch}
+.outcome .intro{margin:12px 0 28px}
 .cta,.action{gap:25px;flex-wrap:wrap;font-weight:600;font-size:1rem}
 .action{background:var(--ice);color:#02232c;padding:16px 23px;border-radius:50px;gap:11px;font-weight:700;transition:transform .2s}
 .action:hover{transform:translateY(-2px);background:#a6fff0}
@@ -62,9 +62,9 @@ dialog video{display:block;max-height:81dvh;width:min(88vw,37.4dvh);height:auto}
 dialog a{display:block;padding:12px;font-size:1rem}
 dialog img{width:min(900px,94vw);display:block}
 .close{position:fixed;top:14px;right:16px;font-size:1.8rem;border-radius:50%;width:46px;height:46px;background:#12363a;color:#fff;line-height:1}
-@media(max-width:930px){.hero{min-height:580px}.hero h1{font-size:6.5vw}.tour,.template{gap:5%}.cta{gap:18px}.intro{font-size:1.1rem}.action{padding:14px 19px}.launch{max-width:37ch}}
-@media(max-width:740px){.wide{display:none}nav{height:70px;font-size:.94rem;gap:15px}.brand{font-size:1.12rem;gap:6px}.brand img{width:34px;height:34px}.hero,.tour,.template{grid-template-columns:1fr;gap:40px;padding:55px 0}.hero h1{font-size:clamp(3.2rem,12.2vw,5.8rem)}.hero h1 br:first-child{display:none}.hero h1 em{display:inline}.lead{position:relative}.stage{background:radial-gradient(ellipse 85% 40% at 60% 75%,#144a5b,transparent),#040c11}.stage canvas{top:47%;height:53%}.show{width:min(100%,407px);margin:16px auto}.intro{margin:24px 0}.cta{font-size:.95rem}.action{font-size:.96rem}.launch{font-size:.9rem}.tour,.template,.last,article{padding:68px 0}.chooser,.options{gap:8px}.chooser button,.options button{padding:10px 13px}.last h2,.template h2,.tour h2{font-size:clamp(2.65rem,9vw,3.7rem)}footer span{width:100%}}
-@media(max-width:385px){nav{width:94%;gap:10px;font-size:.875rem}.brand{font-size:1rem}.hero h1{font-size:12vw}.action{padding:12px}.cta{gap:12px}.hero .small{font-size:.8rem}}
+@media(max-width:930px){.hero{min-height:580px}.tour,.template{gap:5%}.cta{gap:18px}.intro{font-size:1.1rem}.action{padding:14px 19px}.launch{max-width:37ch}}
+@media(max-width:740px){.wide{display:none}nav{height:70px;font-size:.94rem;gap:15px}.brand{font-size:1.12rem;gap:6px}.brand img{width:34px;height:34px}.hero,.tour,.template{grid-template-columns:1fr;gap:40px;padding:55px 0}.stage{background:linear-gradient(#06151e,#010608 54%,#000)}.cta{font-size:.95rem}.action{font-size:.96rem}.launch{font-size:.9rem}.tour,.template,.last,article{padding:68px 0}.chooser,.options{gap:8px}.chooser button,.options button{padding:10px 13px}.last h2,.template h2,.tour h2{font-size:clamp(2.65rem,9vw,3.7rem)}footer span{width:100%}}
+@media(max-width:385px){nav{width:94%;gap:10px;font-size:.875rem}.brand{font-size:1rem}.action{padding:12px}.cta{gap:12px}.hero .small{font-size:.8rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.action{transition:none}}
 
 [hidden]{display:none!important}
@@ -82,22 +82,23 @@ dialog .transcript{padding:0 8px 12px}
 article li{padding-bottom:12px}
 button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #faab64;outline-offset:4px}
 @media(max-width:740px){.smart{padding-block:60px}.smart img{width:246px}.ai-band{background:radial-gradient(ellipse 85% 36% at 50% 75%,#125664,transparent),#0a1c27}.hero .small{font-size:.8rem;letter-spacing:.105em}.share h1{font-size:3rem}}
-.hero h1{font-size:clamp(2.85rem,5.1vw,4.95rem)}
-.hero h1 br:first-child{display:none}
-.hero h1 em{display:block}
-.hero h1 em br{display:block}
+.hero h1{font-size:min(5.35vw,4.7rem)}
 @media (max-width:740px){
- .hero{padding-top:38px}
- .lead .small{margin-bottom:15px}
- .hero h1{font-size:clamp(2.08rem,9.75vw,4.1rem)}
- .hero h1 em br{display:none}
- .intro{font-size:1.05rem;line-height:1.45;margin:22px 0}
+ .hero{padding:28px 0 32px;gap:0}
+ .hero .lead{display:contents}
+ .hero .outcome{order:1}
+ .hero .show{margin:20px auto 0}
+ .stage canvas{top:12%;height:61%}
+ .lead .small{margin-bottom:12px}
+ .hero h1{font-size:min(10.4vw,4.65rem)}
+ .intro{font-size:1.03rem;line-height:1.42;margin:16px 0 0}
+ .outcome .intro{margin:8px 0 18px}
  .hero .cta{column-gap:18px;row-gap:10px}
  .hero .cta .action{padding:13px 16px;font-size:.94rem;gap:8px}
  .hero .cta a{font-size:.95rem}
- .hero .launch{font-size:.9rem;margin-top:17px;line-height:1.55}
+ .hero .launch{font-size:.9rem;margin:17px 44px 0 0;line-height:1.55}
  .smart .copy .fine{margin-bottom:0}
- .hero .show{margin-top:2px}
+ .hero .show{max-width:480px}
 }
 @media (max-width:380px){.hero .cta{column-gap:12px}.hero .cta .action{padding:13px 12px}}
 nav [aria-current="page"]{color:var(--ice)}
@@ -105,13 +106,13 @@ nav [aria-current="page"]{color:var(--ice)}
 @media(max-width:350px){header nav{gap:9px;font-size:.81rem}header .brand img{width:26px;height:26px}}
 
 /* Keep the luminous surface behind the device art, clear of the copy. */
-#spectrum{mask-image:linear-gradient(90deg,transparent 11%,#0001 31%,#0003 42%,#000 56%)}
+#spectrum{mask-image:linear-gradient(90deg,transparent 51%,#000 58%)}
 #wave-motion{position:absolute;bottom:16px;right:max(16px,3vw);display:grid;place-items:center;width:44px;height:44px;border:1px solid #c1faff42;border-radius:50%;background:#06151fbd;color:#c7e4ee}
 #wave-motion:hover{color:#fff;border-color:var(--ice)}
 #wave-motion .resume,#wave-motion.paused .pause{display:none}
 #wave-motion.paused .resume{display:block}
 @media(max-width:740px){
- #spectrum{mask-image:linear-gradient(180deg,transparent,#000 22%,#000 89%,transparent)}
+ #spectrum{mask-image:linear-gradient(180deg,transparent 22%,#000 41%,#000 74%,transparent 92%)}
  #wave-motion{bottom:12px;right:12px}
 }
 
@@ -119,7 +120,13 @@ nav [aria-current="page"]{color:var(--ice)}
 .studio{display:flex;align-items:center;height:40px;gap:2px;border-left:1px solid #36505a;margin-left:8px;padding-left:18px;font:500 .89rem/1 system-ui,sans-serif;letter-spacing:0;color:#c0d3dd}
 header .brand .studio img{width:78px;height:78px;border-radius:0}
 .hero .intro strong{font-weight:650;color:#eefffd}
-.hero .show{aspect-ratio:1 / 1.11;display:block}
+/* Fade the studio backdrop into the animated stage, keeping the screens and report opaque. */
+.hero .show img{
+  mask-image:linear-gradient(90deg,transparent,#000 12%,#000 97%,transparent),
+             linear-gradient(transparent,#000 3%,#000 88%,transparent);
+  mask-composite:intersect;
+}
+.preview{aspect-ratio:1 / 1.11;width:min(94%,460px);margin:32px auto}
 .show img{display:block;width:100%;height:auto}
 .tablet,.phone{position:absolute;background:#020405;box-shadow:0 0 0 2px #6e858b,0 0 0 4px #212e33,0 0 0 5px #7f9496,0 28px 60px #0009}
 .tablet{width:71%;top:4%;left:4%;padding:2.6%;border-radius:7.5% / 5.8%;transform:rotate(-6deg)}
@@ -145,7 +152,6 @@ header .brand .studio img{width:78px;height:78px;border-radius:0}
  header .brand{font-size:1.15rem;gap:7px}
 }
 @media(max-width:740px){
- .hero .show{margin-inline:auto}
  header nav{gap:14px}
  .studio{height:30px;font-size:.76rem;padding-left:9px}
  header .brand .studio img{width:61px;height:61px}
