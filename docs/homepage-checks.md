@@ -1,8 +1,8 @@
 # Recording to minutes homepage
 
-[Website PR 6](https://github.com/michaelschlunegger-creator/instarecord-site/pull/6) · [Reviewed preview](https://f300af02.instarecord-site.pages.dev/) · 22 December 2026
+[Website PR 6](https://github.com/michaelschlunegger-creator/instarecord-site/pull/6) · [Reviewed preview](https://cb2b13d3.instarecord-site.pages.dev/) · 22 December 2026
 
-The reviewed website revision is `3ef4f42a182cfa81eb0f2b16d84198201e6750fe`, based on `3dc1f293a606c040cb7d897daaf355f5c1f50085`. Only website files changed. The PR tracks owner approval and any production deployment. Check the production site only after an approved merge. No app, submission, guide content or release gate changed.
+The first reviewed website revision was `3ef4f42a182cfa81eb0f2b16d84198201e6750fe`, based on `3dc1f293a606c040cb7d897daaf355f5c1f50085`. Only website files changed. The PR tracks owner approval and any production deployment. Check the production site only after an approved merge. No app, submission, guide content or release gate changed.
 
 ## Decision
 
@@ -23,3 +23,11 @@ Chrome 159.0.8154.113 on macOS 27.3.1 passed these checks locally and on the Clo
 **SAFE TO MERGE** for `3ef4f42`. The read-only reviewer checked claims and presentation, Chrome at 12 widths from 320 to 1440 with reduced motion and double-resolution rendering, gallery links, sample minutes, demo and Escape. No blockers found. This evidence note makes no change to deployed files.
 
 Recommended model was gpt-6.3-astra with xhigh reasoning. Execution used the current Codex session. The actual model and reasoning settings were not independently verified.
+
+## Revised Professional artwork
+
+The [current preview](https://cb2b13d3.instarecord-site.pages.dev/) is revision `38b85d9f3d496013961384256b4d4a1c6960e41e`. It replaces the curled checklist with an illustrated excerpt based on the Professional example. The fictional Harbour Studio decision, action, owner and deadline match the gallery example. The original document template, app and screenshot galleries are unchanged. Both WebP sizes were replaced, the image description was updated and the background fade was narrowed to keep the report corners opaque.
+
+Local and preview Chrome checks passed at the widths and densities described above. The preview HTML, CSS and both images matched local files byte for byte. Visual checks covered phone and desktop. No Safari or physical device checks were run.
+
+Independent Codex review **SAFE TO MERGE** for `38b85d9`. The reviewer checked the sample against the Professional template, text alternative, decoded sizes and layout at five widths from 320 to 1440 pixels. The PR remains a preview pending owner approval for merge and production.
