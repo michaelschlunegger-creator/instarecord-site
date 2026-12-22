@@ -27,3 +27,9 @@ Verify that the credit and header links fit on narrow screens, the iPad availabi
 The Features link opens `/#tour`. The iPhone editor close-up uses the same unmodified screen as the second gallery item. Its waveform comes from a five-second synthetic speech example with pauses and volume changes in an isolated simulator fixture. The other seven images come from the Build 77 simulator examples. The source app revision for the editor was 8f5598d. The fixture and its audio stay outside the website. These illustrations do not establish real-world device performance.
 
 Open any screenshot for the full-screen viewer. Use the arrows to move between iPhone and Apple Watch, Escape or the close button to return, and the image itself to open the original. Links open the original directly without JavaScript. Keep Home visible in the header and footer on narrow screens. Regenerate How-To from Support when changing these shared links. Guide lessons and their Build 76 images remain separate.
+
+## Homepage artwork
+
+The opening headline pairs recording with meeting minutes. The supporting text explains transcription, optional Apple Intelligence drafting on supported iPhones and user review before sharing. The sample minutes link opens the existing five styles. The previous three-device composition appears in the iPad availability answer.
+
+The square artwork is a generated product illustration based on the phone and Watch home screens. It is separate from the simulator galleries. The two WebP sizes serve the same composition. Preserve the intrinsic dimensions, high fetch priority, descriptive text and clear space for the wave. On narrow screens the picture appears between the introduction and the drafting explanation.
