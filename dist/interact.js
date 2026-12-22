@@ -6,18 +6,7 @@ for(const d of all('dialog')){
  d.querySelector('.close').onclick=()=>d.close()
  d.onclick=e=>{if(e.target===d)d.close()}
 }
-const steps={
- map:['Find it by place.','Remember the room but not the title? With location enabled, tap a pin on the Watch map to find recordings saved nearby.','Apple Watch Map showing two recording pins'],
- read:['Keep the original.',$('#step').textContent,$('#feature').alt],
- wrist:['Hands full?','Record directly on your Watch or control the paired iPhone. Open a saved transcript on your wrist and share a short excerpt when Watch reading is enabled.','A transcript excerpt on Apple Watch'],
- send:['Choose what goes.','Send the audio, the available words or both. See the filenames before you share and keep the rest of your notes to yourself.','Audio and transcript options in the share menu']
-}
 function select(group,button){all(group).forEach(el=>el.setAttribute('aria-pressed',String(el===button)))}
-for(const b of all('[data-step]'))b.onclick=()=>{
- select('[data-step]',b);const id=b.dataset.step,entry=steps[id]
- $('#step-title').textContent=entry[0];$('#step').textContent=entry[1]
- const pic=$('#feature');pic.src=id+'.webp';pic.alt=entry[2];pic.classList.toggle('square',id==='wrist'||id==='map')
-}
 for(const b of all('[data-look]'))b.onclick=()=>{
  select('[data-look]',b);$('#sheet').src=b.dataset.look+'.webp'
  $('#sheet').alt='Example of meeting minutes in the '+b.textContent+' style'
@@ -35,4 +24,33 @@ for(const button of all('[data-ai]')) button.onclick=()=>{
   $('#ai-copy').textContent=choices[key][0]
   $('#example-image').src=key+'.webp'
   $('#example-image').alt=choices[key][1]
+}
+
+// Keep the screenshot links usable even without a dialog or JavaScript.
+const screens = $('#screens')
+const shots = all('.shots a')
+let current = 0
+function showScreen(index) {
+  current = (index + shots.length) % shots.length
+  const link = shots[current]
+  const device = link.closest('.watches') ? 'Apple Watch' : 'iPhone'
+  $('#screen-title').textContent = device + ' · ' + link.querySelector('strong').textContent
+  $('#position').textContent = (current + 1) + ' / ' + shots.length
+  $('#screen-image').alt = link.querySelector('img').alt
+  $('#screen-image').src = link.href
+  $('#original').href = link.href
+}
+for (const link of all('.shots a, .detail')) {
+  link.onclick = event => {
+    if (!screens.showModal || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
+    event.preventDefault()
+    showScreen(shots.findIndex(shot => shot.href === link.href))
+    screens.showModal()
+  }
+}
+$('#next').onclick = () => showScreen(current + 1)
+$('#previous').onclick = () => showScreen(current - 1)
+screens.onkeydown = event => {
+  if (event.key === 'ArrowRight') showScreen(current + 1)
+  if (event.key === 'ArrowLeft') showScreen(current - 1)
 }

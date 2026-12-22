@@ -9,7 +9,7 @@
 <link rel="icon" href="icon.webp"><link rel="stylesheet" href="site.css"><script src="interact.js" defer></script><script src="wave.js" defer></script>
 <link rel="canonical" href="https://instarecord-site.pages.dev/"><link rel="apple-touch-icon" href="touch.png"><meta property="og:url" content="https://instarecord-site.pages.dev/"><meta property="og:type" content="website"><meta property="og:site_name" content="InstaRecord"><meta property="og:image:alt" content="InstaRecord on iPhone. From voice notes to meeting minutes."><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="InstaRecord · From voice notes to meeting minutes"><meta name="twitter:description" content="Record on iPhone or Apple Watch. Turn transcripts into meeting minutes with Apple Intelligence on supported iPhones. Review each suggestion and export to Word or PDF."><meta name="twitter:image" content="https://instarecord-site.pages.dev/social.jpg"><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "url": "https://instarecord-site.pages.dev/", "name": "InstaRecord", "inLanguage": "en"}, {"@type": "MobileApplication", "name": "InstaRecord", "applicationCategory": "BusinessApplication", "operatingSystem": "iOS 27 or later", "description": "Record on iPhone or Apple Watch. Turn transcripts into meeting minutes with Apple Intelligence on supported iPhones. Review each suggestion and export to Word or PDF.", "url": "https://instarecord-site.pages.dev/", "image": "https://instarecord-site.pages.dev/social.jpg", "author": {"@type": "Person", "name": "Michael Schlunegger"}}, {"@type": "VideoObject", "name": "InstaRecord Smart Fill walkthrough", "description": "Review and edit draft meeting minutes in a sample iPhone workflow.", "thumbnailUrl": "https://instarecord-site.pages.dev/demo-poster.webp", "contentUrl": "https://instarecord-site.pages.dev/walkthrough.mp4", "duration": "PT24S", "uploadDate": "2026-12-21"}]}</script></head>
 <body>
-<header><nav aria-label="Main"><a class="brand" href="./"><img src="icon.webp" width="44" height="44" alt="">InstaRecord<span class="studio">By <img src="navarro-studios.png" width="78" height="78" alt="Navarro Studios"></span></a><a class="wide" href="#smart">Smart Fill</a><a class="wide" href="#tour">Features</a><a href="how-to.html">How-To</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav></header>
+<header><nav aria-label="Main"><a class="brand" href="./"><img src="icon.webp" width="44" height="44" alt="">InstaRecord<span class="studio">By <img src="navarro-studios.png" width="78" height="78" alt="Navarro Studios"></span></a><a class="home" href="./" aria-current="page">Home</a><a class="wide" href="#smart">Smart Fill</a><a class="wide" href="#tour">Features</a><a href="how-to.html">How-To</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav></header>
 <main>
 <div class="stage">
 <canvas id="spectrum" aria-hidden="true"></canvas>
@@ -17,7 +17,7 @@
 <div class="lead"><p class="small">iPhone · Apple Watch · iPad preview</p>
 <h1>From voice notes <em>to meeting <br>minutes.</em></h1>
 <p class="intro">Record on iPhone or Apple Watch. With <strong>Apple Intelligence</strong> on supported iPhones, Smart Fill turns your transcript into draft minutes. Review decisions and next steps before you share.</p>
-<div class="cta"><button class="action" id="play"><svg aria-hidden="true" width="19" height="21" viewBox="0 0 19 21"><path d="M2 2 Q2 0 4 1 L18 9 Q20 10.5 18 12 L4 20 Q2 21 2 19Z" fill="currentColor"/></svg>Watch the demo <span>0:24</span></button><a href="#templates">See styles</a></div>
+<div class="cta"><button class="action" id="play"><svg aria-hidden="true" width="19" height="21" viewBox="0 0 19 21"><path d="M2 2 Q2 0 4 1 L18 9 Q20 10.5 18 12 L4 20 Q2 21 2 19Z" fill="currentColor"/></svg>Watch the demo <span>0:24</span></button><a href="#templates">See styles</a><a class="browse" href="#tour">Explore screenshots ↓</a></div>
 <p class="launch">Coming to the App Store &nbsp;·&nbsp; No subscription</p>
 </div>
 <div class="show">
@@ -39,14 +39,47 @@
 <p id="ai-copy" aria-live="polite">Choose a transcript or your own notes. Smart Fill suggests entries for empty fields and keeps your edits intact.</p>
 <p class="fine">Illustrative example from the iPhone simulator. Apple Intelligence must be enabled and available. You can always enter details yourself.</p>
 </div><div class="device"><img id="example-image" src="source.webp" width="672" height="1458" loading="lazy" alt="Smart Fill with sample notes about Ana and Oslo"></div></section></div>
-<section id="tour" class="tour"><div class="copy">
-<p class="small">Explore the app</p><h2 id="step-title">Keep the original.</h2>
-<div class="chooser">
-<button aria-pressed="true" data-step="read">Listen and edit</button><button aria-pressed="false" data-step="wrist">On your wrist</button><button aria-pressed="false" data-step="map">Watch map</button><button aria-pressed="false" data-step="send">Share a copy</button>
+<section id="tour" class="gallery" aria-labelledby="phone-title">
+  <div class="spotlight">
+    <div>
+      <p class="small">Inside the iPhone editor</p>
+      <h2>See the pauses.<br><em>Hear the detail.</em></h2>
+      <p>Zoom in on the waveform to replay a phrase. Select timed words to edit the audio, then save a new version and keep the original.</p>
+    </div>
+    <a class="detail" href="screens/editor.png" aria-label="Enlarge the iPhone audio editor">
+      <span class="timeline"><img src="screens/editor.png" width="1206" height="2622" alt="Five seconds of sample speech with distinct peaks and pauses" loading="lazy"></span>
+      <span>View the full editor <span aria-hidden="true">↗</span></span>
+    </a>
+  </div>
+  <h3 id="phone-title">On iPhone</h3>
+  <div class="shots phones">
+    <a href="screens/guide.jpg"><span class="frame"><img src="screens/guide.jpg" width="1206" height="2622" alt="The seven steps from recording to sharing" loading="lazy"></span>
+      <strong>Choose a step</strong>Start with a new recording or open a saved one.</a>
+    <a href="screens/editor.png"><span class="frame"><img src="screens/editor.png" width="1206" height="2622" alt="The waveform and linked transcript for Morning notes" loading="lazy"></span>
+      <strong>Listen and edit</strong>Follow the transcript and mark a moment to revisit.</a>
+    <a href="screens/example.jpg"><span class="frame"><img src="screens/example.jpg" width="1206" height="2622" alt="A filled example of a memorandum in the Modern style" loading="lazy"></span>
+      <strong>Preview a document</strong>See a filled example before you choose a style.</a>
+    <a href="screens/share.jpg"><span class="frame"><img src="screens/share.jpg" width="1206" height="2622" alt="Sharing options for audio, the linked transcript or both" loading="lazy"></span>
+      <strong>Share your way</strong>Send the audio, the available transcript or both.</a>
+  </div>
+</section>
+<div class="watch-band">
+<section class="gallery" aria-labelledby="watch-title">
+  <p class="small">Apple Watch</p>
+  <h2 id="watch-title">From your wrist.</h2>
+  <div class="shots watches">
+    <a href="screens/watch-home.jpg"><span class="frame"><span class="watch"><img src="screens/watch-home.jpg" width="422" height="514" alt="Watch and iPhone recording controls" loading="lazy"></span></span>
+      <strong>Start recording</strong>Record on your Watch or control your paired iPhone.</a>
+    <a href="screens/watch-map.jpg"><span class="frame"><span class="watch"><img src="screens/watch-map.jpg" width="422" height="514" alt="Two saved pins grouped on the Watch map" loading="lazy"></span></span>
+      <strong>Find it by place</strong>With location enabled, use the map to find nearby recordings.</a>
+    <a href="screens/watch-recording.jpg"><span class="frame"><span class="watch"><img src="screens/watch-recording.jpg" width="422" height="514" alt="Project review with Download and Share audio controls" loading="lazy"></span></span>
+      <strong>Open a recording</strong>Check its duration, download a copy or share audio.</a>
+    <a href="screens/watch-excerpt.jpg"><span class="frame"><span class="watch"><img src="screens/watch-excerpt.jpg" width="422" height="514" alt="Transcript excerpt with the Share excerpt button" loading="lazy"></span></span>
+      <strong>Share an excerpt</strong>Read a passage on your wrist when Watch reading is enabled.</a>
+  </div>
+  <p class="source-note">Simulator screenshots with sample content. Select any screen to enlarge it.</p>
+</section>
 </div>
-<p id="step" aria-live="polite">Tap a timestamp to revisit a detail. With timed words, select a passage and listen to the edit. Save a new version and keep the first take in your library.</p>
-</div>
-<div class="sample"><img id="feature" src="read.webp" alt="A linked transcript in the audio editor" loading="lazy"></div></section>
 <div class="paper"><section id="templates" class="template"><div class="copy">
 <p class="small">20 document templates</p><h2>Same meeting.<br>Five styles.</h2>
 <p>Compare five styles for the same set of minutes. Use Smart Layout to rearrange or hide fields, then add your logo and signature. Preview the page before you export it.</p>
@@ -63,7 +96,19 @@
 <p class="fine">Ask permission before recording. See the <a href="privacy.html">privacy policy</a> or <a href="support.html">get support</a>.</p>
 </section>
 </main>
-<footer><span>© 2026 Michael Schlunegger</span><a href="share.html">Share InstaRecord</a><a href="how-to.html">How-To</a><a href="support.html">Support</a><a href="privacy.html">Privacy Policy</a></footer>
+<footer><span>© 2026 Michael Schlunegger</span><a href="./">Home</a><a href="share.html">Share InstaRecord</a><a href="how-to.html">How-To</a><a href="support.html">Support</a><a href="privacy.html">Privacy Policy</a></footer>
 <dialog id="demo" aria-label="InstaRecord walkthrough"><button class="close" aria-label="Close video">×</button><video playsinline controls preload="none" poster="demo-poster.webp" src="walkthrough.mp4" aria-label="InstaRecord Smart Fill walkthrough using sample suggestions. Music only."></video><a href="walkthrough.mp4">Open the video separately</a><a class="transcript" href="support.html#demo">Read the walkthrough</a></dialog>
 <dialog id="larger" aria-label="Full document"><button class="close" aria-label="Close document">×</button><img id="large" alt="Enlarged sample document"></dialog>
+<dialog id="screens" aria-labelledby="screen-title">
+  <div class="screen-bar">
+    <span id="screen-title" aria-live="polite"></span>
+    <button class="close" aria-label="Close screenshot" autofocus>×</button>
+  </div>
+  <a id="original" target="_blank" rel="noopener" aria-label="Open full-resolution screenshot in a new tab"><img id="screen-image" alt=""></a>
+  <div class="screen-bar">
+    <button id="previous" aria-label="Previous screenshot">←</button>
+    <span id="position"></span>
+    <button id="next" aria-label="Next screenshot">→</button>
+  </div>
+</dialog>
 </body></html>

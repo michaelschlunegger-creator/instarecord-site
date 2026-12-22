@@ -21,3 +21,9 @@ For a visual check, compare the homepage at phone and desktop widths. Check the 
 The navigation credits Navarro Studios using the mint and white Pearl logo. The guide uses the Support header through `build_guide.py`. The 13-inch iPad Pro simulator screenshot uses synthetic data from the Build 77 recording screen before pairing. The public page labels the iPad as a preview. It makes no promise of availability in the initial release. Keep Apple Intelligence claims limited to supported devices.
 
 Verify that the credit and header links fit on narrow screens, the iPad availability answer opens and both sides of the Watch band remain visible. The guide lessons and illustrations still describe Build 76.
+
+## Device galleries and Home navigation
+
+The Features link opens `/#tour`. The iPhone editor close-up uses the same unmodified screen as the second gallery item. Its waveform comes from a five-second synthetic speech example with pauses and volume changes in an isolated simulator fixture. The other seven images come from the Build 77 simulator examples. The source app revision for the editor was 8f5598d. The fixture and its audio stay outside the website. These illustrations do not establish real-world device performance.
+
+Open any screenshot for the full-screen viewer. Use the arrows to move between iPhone and Apple Watch, Escape or the close button to return, and the image itself to open the original. Links open the original directly without JavaScript. Keep Home visible in the header and footer on narrow screens. Regenerate How-To from Support when changing these shared links. Guide lessons and their Build 76 images remain separate.
