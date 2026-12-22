@@ -7,7 +7,7 @@ if(navigator.share || navigator.clipboard?.writeText){
   button.addEventListener('click',async()=>{
     message.textContent=''
     try{
-      if(navigator.share) await navigator.share({title:'InstaRecord',text:'From voice notes to meeting minutes. Watch the Smart Fill demo.',url})
+      if(navigator.share) await navigator.share({title:'InstaRecord',text:'Record, transcribe and share voice notes, interviews, lectures and meetings. Control iPhone recording from your Apple Watch.',url})
       else {await navigator.clipboard.writeText(url);message.textContent='Website link copied.'}
     }catch(error){ if(error.name!=='AbortError') message.textContent='Use the link below to copy the website address.' }
   })
